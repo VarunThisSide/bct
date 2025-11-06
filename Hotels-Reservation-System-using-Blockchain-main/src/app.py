@@ -3,8 +3,8 @@ from web3 import Web3,HTTPProvider
 import json
 import os
 
-register_contract_address='0x19C6091A9618d1BF67bD73D2EffC1f69A5450D07'
-rooms_contract_address='0xE1FCeF660A55809db6C53d46CF340Bd18b23C9EB'
+register_contract_address='0xd71D574c5EFA09F09bBEBd0D61bfa1783A666Ad7'
+rooms_contract_address='0x8d586803428c4d3455Afb3B52743f698c50fA736'
 
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
